@@ -1,39 +1,11 @@
 # 💫 About Me: [guigor020.github.io](https://guigor020.github.io/)
 
-**Currently:** Master's student in **Data Science & AI** at Mundiapolis University. I am actively seeking a 6-month **Graduation Project (PFE) Internship** starting in early 2026.
+### Hi, I'm Mouhamadou Gorgui CISSE 👋
 
-**👯 Looking to Collaborate:** On innovative projects involving **Machine Learning**, **Computer Vision** (YOLOv8), or **AI-driven Cybersecurity**.
+**Data Scientist | Machine Learning & AI | MLOps & Data Engineering**
 
-**🤝 Seeking Help:** With advanced **MLOps pipelines** and large-scale deployment of **Generative AI** models.
+Master's graduate in **Data Science & Artificial Intelligence** with an academic and technical foundation in **Telecommunications & Cybersecurity**. I design and deploy end-to-end, production-ready AI solutions, real-time observability pipelines, and secure data workflows.
 
-**🌱 Currently Learning:** Advanced **NLP** techniques (RAG, Transformers) and the latest trends in **Threat Analysis** using AI.
-
-**💬 Ask Me About:** My **Geopolitical Analytics Dashboard**, **RAG pipelines**, or how I reduced malicious redirections to 0% at AIBD SA.
-
-**⚡ Fun fact:** I have a **hybrid profile**! I started with a Bachelor's in **Telecommunications and IT Security** before diving into AI.
-
----
-
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouhamadou-gorgui-cisse-143b99207) 
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)]([https://www.kaggle.com/](https://www.kaggle.com/gorguiciss)) 
----
-
-### 🛠 Tech Stack:
-
-**Data Science & Deep Learning:**
-* 🐍 **Python:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn.
-* 🧠 **AI:** PyTorch, TensorFlow, Keras, YOLOv8, Transformers (RAG).
-* 🚀 **MLOps:** MLflow, DVC, Docker, Hugging Face, Flask, Git.
-
-**Cybersecurity & Infrastructure:**
-* 🛡️ **Security:** SIEM, Log Analysis, Vulnerability Assessment, Threat Analysis.
-* 🌐 **Networking:** TCP/IP, Routing & Switching (CCNA), VPN, ACLs.
-
----
-
-### 🏆 Featured Projects:
-* **Geopolitical Analytics Dashboard:** Interactive geospatial visualizations and time-trend analysis built with Streamlit.
-* **Cybersecurity AI Assistant:** A RAG pipeline for semantic search based on cybersecurity corpora.
-* **Classroom Attention Detection:** Fine-tuned YOLOv8 model for real-time behavioral monitoring.
-
+- 🔭 **Recent Work:** Engineered an **AIOps** anomaly detection system (`Isolation Forest`) and real-time telemetry pipeline (`OpenTelemetry`, `Kafka`, `ClickHouse`, `Grafana`) in a telecom environment.
+- 🧠 **AI & ML Focus:** NLP & Retrieval-Augmented Generation (`LangChain`, `FAISS`, `Transformers`), Computer Vision (`YOLOv8`, `OpenCV`), and MLOps (`Docker`, `MLflow`, `DVC`, `Flask`).
+- 🛡️ **Security & Infra:** Background in network architecture, vulnerability assessment, and system hardening (`CompTIA Security+`, `Cisco CCNA`).
